@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Neha Akram
 
-🌱 I’m a Web Development student at Saylani  
+🌱 I’m a Web Development student at SMIT
 💻 Currently learning: HTML, CSS, Bootstrap, JavaScript  
 ✨ Passionate about clean design and responsive websites  
 📚 Love learning and growing as a Frontend Developer  
